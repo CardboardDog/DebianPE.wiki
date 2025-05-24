@@ -1,0 +1,1 @@
+Flash iso, extend partition, rename partition, copy persistence.
