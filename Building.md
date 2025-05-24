@@ -1,1 +1,1 @@
-Guide to patching goes hear.
+Guide to patching goes here.
