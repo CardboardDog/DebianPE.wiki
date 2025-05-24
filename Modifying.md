@@ -1,0 +1,1 @@
+Explain how to patch custom iso files.
